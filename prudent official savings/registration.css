@@ -1,0 +1,34 @@
+body{
+  background-color: darkgreen;
+  justify-items: center;
+}
+.data-info{
+ margin-bottom: 15px;
+}
+label{
+  display: block;
+}
+
+input{
+  padding: 5px 50px;
+}
+
+.button{
+  padding: 10px 15px;
+  background-color: darkgoldenrod;
+  font-size: larger;
+}
+
+
+@media(max-width:660px) {
+
+  input {
+      padding: 4px 25px;
+    }
+  
+    .button {
+      padding: 5px 9px;
+      background-color: darkgoldenrod;
+      font-size: large;
+    }
+}
